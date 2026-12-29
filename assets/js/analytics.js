@@ -1,14 +1,13 @@
 /**
  * Google Analytics 4 for nethrakashi.com
  *
- * Paste the Measurement ID (Analytics > Admin > Data streams, looks like
- * G-XXXXXXXXXX) between the quotes below. While it is empty, nothing is
- * loaded and nothing is tracked.
+ * The Measurement ID comes from Analytics > Admin > Data streams. If it is
+ * empty, nothing is loaded and nothing is tracked.
  */
 (function() {
   "use strict";
 
-  const MEASUREMENT_ID = '';
+  const MEASUREMENT_ID = 'G-VB9FCCNGR6';
 
   if (!MEASUREMENT_ID) return;
 
