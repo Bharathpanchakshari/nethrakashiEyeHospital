@@ -44,14 +44,12 @@
   }, true);
 
   // The booking form is a Google Form in an iframe. Its first load is the empty
-  // form; it loads again when the visitor sends it.
-  document.addEventListener('DOMContentLoaded', function() {
-    const form = document.querySelector('iframe[src*="docs.google.com/forms"]');
-    if (!form) return;
-    let loads = 0;
-    form.addEventListener('load', function() {
-      loads += 1;
-      if (loads === 2) gtag('event', 'booking_form_submit');
-    });
-  });
+  // form; it loads again when the visitor sends it. Listening on the document
+  // from the start catches a first load that finishes before the page is ready.
+  let formLoads = 0;
+  document.addEventListener('load', function(e) {
+    if (!e.target.matches || !e.target.matches('iframe[src*="docs.google.com/forms"]')) return;
+    formLoads += 1;
+    if (formLoads === 2) gtag('event', 'booking_form_submit');
+  }, true);
 })();
