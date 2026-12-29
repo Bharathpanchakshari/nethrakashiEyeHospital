@@ -171,7 +171,7 @@
           let section = document.querySelector(window.location.hash);
           let scrollMarginTop = getComputedStyle(section).scrollMarginTop;
           window.scrollTo({
-            top: section.offsetTop - parseInt(scrollMarginTop),
+            top: section.getBoundingClientRect().top + window.scrollY - parseInt(scrollMarginTop),
             behavior: 'smooth'
           });
         }, 100);

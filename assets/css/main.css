@@ -149,11 +149,15 @@ h6 {
 }
 
 .header .logo img {
+  width: auto;
   max-height: 36px;
   margin-right: 8px;
 }
 
-.header .logo h1 {
+.header .logo h1,
+.header .logo .sitename {
+  font-family: var(--heading-font);
+  line-height: 1.2;
   font-size: 30px;
   margin: 0;
   font-weight: 700;
@@ -661,6 +665,14 @@ h6 {
   font-family: var(--heading-font);
 }
 
+.footer .footer-about .footer-contact a {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
 .footer .footer-contact p {
   margin-bottom: 5px;
 }
@@ -796,6 +808,7 @@ section,
   position: relative;
 }
 
+.section-title h1,
 .section-title h2 {
   font-size: 13px;
   letter-spacing: 1px;
@@ -1958,6 +1971,10 @@ section,
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
 
+.booking-page .main {
+  padding-top: 60px;
+}
+
 .booking .appointment-info,
 .booking .appointment-form {
   background: color-mix(in srgb, #ffcccb, transparent 96%);
@@ -2168,6 +2185,11 @@ section,
   margin-bottom: 20px;
 }
 
+.service-details .service-panel {
+  scroll-margin-top: 100px;
+}
+
+.service-details h2,
 .service-details h3 {
   font-size: 26px;
   font-weight: 700;
